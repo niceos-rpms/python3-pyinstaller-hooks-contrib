@@ -1,0 +1,104 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-pyinstaller-hooks-contrib:python3-pyinstaller-hooks-contrib:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3",
+      "python3-macros",
+      "python3-setuptools"
+    ],
+    "Provides": [
+      "python%{python3_version}dist(pyinstaller-hooks-contrib)"
+    ],
+    "Requires": [
+      "python3"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/pyinstaller-hooks-contrib@2025.8",
+    "purl_rpm": "pkg:rpm/python3-pyinstaller-hooks-contrib@2025.8-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "pyinstaller-hooks-contrib",
+      "version": "2025.8"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "a9661a1f20cd7778077a3c44e5e70514d0ea035301b13a42fd743c0b84e7319a",
+  "metadata_format": 2,
+  "package_dir": "python3-pyinstaller-hooks-contrib",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-pyinstaller-hooks-contrib.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "pyinstaller_hooks_contrib-2025.8.tar.gz",
+        "gost12": "313e7fa70a4edd2b860830bd4e55a59c9b9d5c8d42552df16c1413e47c4de16d",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "pyinstaller_hooks_contrib-2025.8.tar.gz",
+        "remote_url": "https://files.pythonhosted.org/packages/71/d6/e5b378b7d4add8c879295c531309b0320e9c07a70458665d091760ffdc87/pyinstaller_hooks_contrib-2025.8.tar.gz",
+        "sha256": "3402ad41dfe9b5110af134422e37fc5d421ba342c6cb980bd67cb30b7415641c",
+        "size": 164214,
+        "token": "https://files.pythonhosted.org/packages/71/d6/e5b378b7d4add8c879295c531309b0320e9c07a70458665d091760ffdc87/pyinstaller_hooks_contrib-2025.8.tar.gz",
+        "wanted": "pyinstaller_hooks_contrib-2025.8.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2025.8-1",
+    "gost12": "1eb555b5d1147b6426dad6152d151c3f1842dd2e97c838fe1ce0ecaf583a5c8c",
+    "license": "GPL-2.0-or-later",
+    "name_tag": "python3-pyinstaller-hooks-contrib",
+    "preprocessed_sha256": "318ff1cbbe21354af8a8cfc7d9c9b5e75bfecf81198eba6c964b89862b10401a",
+    "release": "1",
+    "sha256": "5839df4ed95787faa3cdd67948d2d867087608c53413661ec97f9e4aaeaae87e",
+    "summary": "Additional hooks for PyInstaller, enhancing its functionality",
+    "url": "https://pypi.org/project/pyinstaller-hooks-contrib",
+    "version": "2025.8"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "files.pythonhosted.org",
+      "pypi.org"
+    ]
+  }
+}

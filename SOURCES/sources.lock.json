@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "pyinstaller_hooks_contrib-2025.8.tar.gz",
+      "gost12": "313e7fa70a4edd2b860830bd4e55a59c9b9d5c8d42552df16c1413e47c4de16d",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "pyinstaller_hooks_contrib-2025.8.tar.gz",
+      "remote_url": "https://files.pythonhosted.org/packages/71/d6/e5b378b7d4add8c879295c531309b0320e9c07a70458665d091760ffdc87/pyinstaller_hooks_contrib-2025.8.tar.gz",
+      "sha256": "3402ad41dfe9b5110af134422e37fc5d421ba342c6cb980bd67cb30b7415641c",
+      "size": 164214,
+      "token": "https://files.pythonhosted.org/packages/71/d6/e5b378b7d4add8c879295c531309b0320e9c07a70458665d091760ffdc87/pyinstaller_hooks_contrib-2025.8.tar.gz",
+      "wanted": "pyinstaller_hooks_contrib-2025.8.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-pyinstaller-hooks-contrib",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2025.8-1",
+    "name": "python3-pyinstaller-hooks-contrib",
+    "release": "1",
+    "version": "2025.8"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-pyinstaller-hooks-contrib.spec",
+    "gost12": "1eb555b5d1147b6426dad6152d151c3f1842dd2e97c838fe1ce0ecaf583a5c8c",
+    "preprocessed_sha256": "318ff1cbbe21354af8a8cfc7d9c9b5e75bfecf81198eba6c964b89862b10401a",
+    "sha256": "5839df4ed95787faa3cdd67948d2d867087608c53413661ec97f9e4aaeaae87e"
+  }
+}

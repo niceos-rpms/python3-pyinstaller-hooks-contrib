@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/pyinstaller-hooks-contrib"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "python3-pyinstaller-hooks-contrib",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pyinstaller-hooks-contrib"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2025.8-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "5839df4ed95787faa3cdd67948d2d867087608c53413661ec97f9e4aaeaae87e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "a9661a1f20cd7778077a3c44e5e70514d0ea035301b13a42fd743c0b84e7319a"
+        }
+      ],
+      "purl": "pkg:rpm/python3-pyinstaller-hooks-contrib@2025.8-1",
+      "type": "library",
+      "version": "2025.8-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3402ad41dfe9b5110af134422e37fc5d421ba342c6cb980bd67cb30b7415641c"
+        }
+      ],
+      "name": "pyinstaller_hooks_contrib-2025.8.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://files.pythonhosted.org/packages/71/d6/e5b378b7d4add8c879295c531309b0320e9c07a70458665d091760ffdc87/pyinstaller_hooks_contrib-2025.8.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "pyinstaller_hooks_contrib-2025.8.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "pyinstaller-hooks-contrib",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-pyinstaller-hooks-contrib"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pyinstaller-hooks-contrib"
+        }
+      ],
+      "purl": "pkg:pypi/pyinstaller-hooks-contrib@2025.8",
+      "type": "library",
+      "version": "2025.8"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/pyinstaller-hooks-contrib"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "python3-pyinstaller-hooks-contrib",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pyinstaller-hooks-contrib"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2025.8-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "5839df4ed95787faa3cdd67948d2d867087608c53413661ec97f9e4aaeaae87e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "a9661a1f20cd7778077a3c44e5e70514d0ea035301b13a42fd743c0b84e7319a"
+        }
+      ],
+      "purl": "pkg:rpm/python3-pyinstaller-hooks-contrib@2025.8-1",
+      "type": "library",
+      "version": "2025.8-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
